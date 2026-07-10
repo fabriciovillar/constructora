@@ -1,0 +1,6 @@
+# robots.txt for AURA Luxury Living
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://aura-living.com/sitemap.xml
